@@ -58,7 +58,7 @@ Standard deviation across the 100 splits:
 
 ## Running it
 
-The dataset is not included in this repository. Put `ai4i2020_balanced.xlsx` in the same folder as the code first. Otherwise `experiment.py` tries to download it from a third-party repository, and that link has not been verified.
+The dataset, `ai4i2020_balanced.xlsx`, is included. Run the commands from the repository folder so the code finds it. If the file is missing, `experiment.py` tries to download it from a third-party repository, and that link has not been verified.
 
 ```
 pip install pandas numpy matplotlib seaborn scikit-learn xgboost openpyxl jinja2 tensorflow
@@ -73,6 +73,7 @@ Run with Python 3.11, pandas 3.1.2, scikit-learn 1.9.1, TensorFlow 2.22.0 and XG
 
 | File | Contents |
 |---|---|
+| `ai4i2020_balanced.xlsx` | Balanced dataset used for all runs (sheet `Balanced_All`) |
 | `experiment.py` | One run of all nine models |
 | `run_100_iterations.py` | Repeats the experiment 100 times and averages the scores |
 | `results.csv` | Scores from one separate run, not part of the 100 |
